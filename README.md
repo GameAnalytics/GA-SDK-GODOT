@@ -97,6 +97,19 @@ on the main thread. `registerRemoteConfigsListener(callable)` does the same thin
 	ga.registerRemoteConfigsListener(_on_remote_configs_updated)
 ```
 
+### Advertising identifier
+
+The SDK reads the platform advertising identifier (GAID on Android, IDFA on iOS) whenever the
+app is allowed to. To opt out, call `enableAdvertisingId(false)` before `init`; the SDK then never
+reads the identifier and flags events as limited ad tracking. The setting is not persisted, so
+call it on every launch. It has no effect on desktop and web, where no advertising identifier is
+collected.
+
+```gdscript
+	ga.enableAdvertisingId(false)
+	ga.init(GAME_KEY, SECRET_KEY)
+```
+
 <br/>
 
 ## Changelog

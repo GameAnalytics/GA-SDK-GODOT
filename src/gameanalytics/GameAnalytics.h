@@ -109,6 +109,7 @@ public:
     void setEnabledManualSessionHandling(bool flag);
     void setEnabledErrorReporting(bool flag);
     void setEnabledEventSubmission(bool flag);
+    void enableAdvertisingId(bool flag);
 
     void setCustomDimension01(const String &dimension);
     void setCustomDimension02(const String &dimension);
