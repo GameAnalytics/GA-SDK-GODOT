@@ -20,7 +20,7 @@
     #define DESKTOP_PLATFORM
 #endif
 
-#define GA_VERSION "godot 3.2.0"
+#define GA_VERSION "godot 3.3.0"
 
 #ifdef IOS_PLATFORM
     #include "GAWrapperIOS.h"

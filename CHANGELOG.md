@@ -3,6 +3,12 @@
 All notable changes to the GameAnalytics Godot SDK.
 
 <!--(CHANGELOG_TOP)-->
+**3.3.0**
+* add `enableAdvertisingId` to opt out of advertising identifier tracking (GAID on Android, IDFA on iOS); call it before `init`
+* updated GameAnalytics C++ SDK dependency to 5.4.4
+* updated GameAnalytics Android SDK dependency to 7.2.2
+* updated GameAnalytics iOS SDK dependency to 5.2.0
+
 **3.2.0**
 * add purchase validation to `addBusinessEvent`: pass `product_id` and `purchase_token` on Android, or `transaction_id` on iOS, and GameAnalytics validates the purchase with the store
 * `store` can be set explicitly in the options, otherwise it defaults to the store of the platform the game is running on
