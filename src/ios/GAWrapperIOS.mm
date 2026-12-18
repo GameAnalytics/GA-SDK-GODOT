@@ -492,7 +492,7 @@ namespace gameanalytics
 
     void GAWrapperIOS::EnableAdvertisingId(bool value)
     {
-        // Note: This method is deprecated and has no effect.
+        [GameAnalytics setEnabledAdvertisingIdTracking:value];
     }
 
     void GAWrapperIOS::EnableSDKInitEvent(bool value)

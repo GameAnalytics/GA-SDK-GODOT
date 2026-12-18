@@ -27,6 +27,7 @@ const EXPECTED_METHODS := [
 	"addErrorEvent", "addAdEvent", "addDesignEventWithValue", "addProgressionEventWithScore",
 	"setCustomDimension01", "setCustomDimension02", "setCustomDimension03",
 	"setEnabledInfoLog", "setEnabledVerboseLog", "setEnabledManualSessionHandling",
+	"setEnabledErrorReporting", "setEnabledEventSubmission", "enableAdvertisingId",
 	"setGlobalCustomEventFields", "setExternalUserId",
 	"startSession", "endSession", "onQuit",
 	"getUserId", "getExternalUserId", "getABTestingId", "getABTestingVariantId",

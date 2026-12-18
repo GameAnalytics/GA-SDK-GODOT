@@ -20,7 +20,7 @@
     #define DESKTOP_PLATFORM
 #endif
 
-#define GA_VERSION "godot 3.2.0"
+#define GA_VERSION "godot 3.3.0"
 
 #ifdef IOS_PLATFORM
     #include "GAWrapperIOS.h"
@@ -699,6 +699,14 @@ godot::String GameAnalytics::getABTestingVariantId() const
     return "";
 }
 
+void GameAnalytics::enableAdvertisingId(bool flag)
+{
+    if(_impl)
+    {
+        _impl->EnableAdvertisingId(flag);
+    }
+}
+
 void GameAnalytics::enableSDKInitEvent(bool flag)
 {
     if(_impl)
@@ -842,6 +850,7 @@ void GameAnalytics::_bind_methods()
     ClassDB::bind_method(D_METHOD("setEnabledManualSessionHandling", "flag"), &GameAnalytics::setEnabledManualSessionHandling);
     ClassDB::bind_method(D_METHOD("setEnabledErrorReporting", "flag"), &GameAnalytics::setEnabledErrorReporting);
     ClassDB::bind_method(D_METHOD("setEnabledEventSubmission", "flag"), &GameAnalytics::setEnabledEventSubmission);
+    ClassDB::bind_method(D_METHOD("enableAdvertisingId", "flag"), &GameAnalytics::enableAdvertisingId);
 
     ClassDB::bind_method(D_METHOD("setCustomDimension01", "dimension"), &GameAnalytics::setCustomDimension01);
     ClassDB::bind_method(D_METHOD("setCustomDimension02", "dimension"), &GameAnalytics::setCustomDimension02);
