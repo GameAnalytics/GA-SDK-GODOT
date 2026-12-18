@@ -1,7 +1,7 @@
 [
     {
         "name": "GA-SDK-CPP",
-        "version": "5.4.1",
+        "version": "5.4.4",
         "url": "https://github.com/GameAnalytics/gameanalytics-sdk-cpp/"
     },
     {
@@ -11,12 +11,12 @@
     },
     {
         "name": "GA-SDK-ANDROID",
-        "version": "7.2.0",
+        "version": "7.2.2",
         "url": "https://github.com/GameAnalytics/GA-SDK-ANDROID/"
     },
     {
         "name": "GA-SDK-IOS",
-        "version": "5.1.0",
+        "version": "5.2.0",
         "url": "https://github.com/GameAnalytics/GA-SDK-IOS/"
     }
 ]
